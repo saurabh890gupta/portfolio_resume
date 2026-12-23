@@ -73,8 +73,8 @@ export const navLinks: NavLink[] = [
 ];
 
 export const socialLinks: SocialLink[] = [
-  { label: 'GitHub', href: 'https://github.com', icon: Github },
-  { label: 'LinkedIn', href: 'https://linkedin.com', icon: Linkedin },
+  { label: 'GitHub', href: 'https://github.com/saurabh890gupta', icon: Github },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/saurabh-gupta-dev', icon: Linkedin },
   { label: 'Twitter', href: 'https://twitter.com', icon: Twitter },
   { label: 'Email', href: 'mailto:saurabh.gup890.sg76@gmail.com', icon: Mail },
 ];

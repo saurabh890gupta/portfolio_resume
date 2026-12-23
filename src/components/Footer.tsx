@@ -75,7 +75,8 @@ export default function Footer() {
         <div className="mt-8 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
           <p>&copy; {new Date().getFullYear()} {personal.name}. All rights reserved.</p>
           <p className="flex items-center gap-1.5">
-            Built with <Heart className="w-4 h-4 text-error-500" /> using React & Tailwind CSS
+            {/* Built with <Heart className="w-4 h-4 text-error-500" /> using React & Tailwind CSS */}
+            Designed & developed with <Heart className="w-4 h-4 text-error-500" /> by Saurabh Gupta
           </p>
         </div>
       </div>

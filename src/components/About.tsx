@@ -21,8 +21,8 @@ export default function About() {
               designing clean APIs to deploying resilient infrastructure on AWS.
             </p>
             <p className="text-slate-400 leading-relaxed">
-              My journey spans the entire stack: crafting pixel-perfect interfaces with React and
-              Angular, building performant backends with Node.js, modeling data in MongoDB and SQL
+              My journey spans the entire stack: crafting pixel-perfect interfaces with Angular and
+              React, building performant backends with Node.js, modeling data in MongoDB and SQL
               databases, and managing cloud infrastructure with AWS services like EC2, S3, and
               CloudWatch. I believe great software is both functional and elegant.
             </p>
